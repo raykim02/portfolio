@@ -3,8 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import { SITE, monthYear, url } from '../lib/site';
-// TODO: swap for a real photo, e.g. '../assets/profile.jpg'
-import profile from '../assets/profile-placeholder.svg';
+import profile from '../assets/Profile.jpg';
 
 // Newest non-draft project, so this link updates itself when a project is added.
 const [latest] = (await getCollection('projects', ({ data }) => !data.draft)).sort(
