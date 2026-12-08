@@ -5,7 +5,7 @@ export const SITE = {
   description:
     'Database developer in Austin, TX, with experience across the data center, finance, and oil and gas industries. Moving into data engineering.',
   tagline: 'Data Engineering · Austin, TX',
-  email: 'hkapray@gmail.com',
+  email: 'raymondkimdev@gmail.com',
   linkedin: 'https://www.linkedin.com/in/raykim02',
   github: 'https://github.com/raykim02',
 };
