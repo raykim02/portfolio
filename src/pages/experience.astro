@@ -33,10 +33,15 @@ const roles = (await getCollection('experience')).sort(
   }
 
   <h2>Education</h2>
-  <p class="company">
-    <Image src={wheatonLogo} alt="" width={24} height={24} densities={[1, 2]} />
-    <b>Wheaton College</b>, B.S. Computer Science, Economics minor <span class="muted">· May 2024</span>
-  </p>
+  <div class="role">
+    <p class="company">
+      <Image src={wheatonLogo} alt="" width={24} height={24} densities={[1, 2]} />
+      <b>Wheaton College</b>
+    </p>
+    <p>
+      B.S. Computer Science, Economics minor <span class="muted dates">· May 2024</span>
+    </p>
+  </div>
 </BaseLayout>
 
 <style>
@@ -62,12 +67,5 @@ const roles = (await getCollection('experience')).sort(
     height: 24px;
     border-radius: 4px;
     flex: none;
-  }
-  h2 + .company {
-    display: block;
-  }
-  h2 + .company img {
-    vertical-align: -6px;
-    margin-right: 0.45rem;
   }
 </style>
